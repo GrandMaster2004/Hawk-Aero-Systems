@@ -1,0 +1,16 @@
+RewriteEngine On
+
+# Serve aboutus.html when visiting /aboutus or /aboutus/
+DirectoryIndex aboutus.html
+
+# Rewrite /aboutus → aboutus.html
+RewriteCond %{REQUEST_URI} ^/aboutus/?$
+RewriteRule ^aboutus/?$ /aboutus/aboutus.html [L]
+
+# Remove .html from address bar
+RewriteCond %{THE_REQUEST} \s/+aboutus/aboutus\.html[\s?]
+RewriteRule ^aboutus/aboutus\.html$ /aboutus [R=301,L]
+
+# Prevent redirect loop
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d

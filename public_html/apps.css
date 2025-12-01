@@ -1,0 +1,121 @@
+.apps-section {
+  position: relative;
+  padding: 90px 0;
+  background: #0b0b0b;
+  color: white;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.05) 1px, transparent 1px);
+  background-size: 40px 40px;
+  overflow: hidden;
+}
+
+.apps-container {
+  max-width: 1340px;
+  margin: auto;
+  padding: 0 30px;
+  position: relative;
+  z-index: 2;
+}
+
+.apps-header h2 {
+  text-align: center;
+  font-size: 30px;
+  font-weight: 400;
+}
+
+.apps-header h2 span {
+  color: #23d5ab;
+}
+
+.apps-header p {
+  text-align: center;
+  margin-top: 10px;
+  color: #a7a7a7;
+  max-width: 630px;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.apps-layout {
+  margin-top: 50px;
+  display: flex;
+  gap: 40px;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* phone */
+.apps-phone {
+  width: 270px;
+  height: 540px;
+  background: black;
+  border-radius: 40px;
+  position: relative;
+  border: 6px solid #303030;
+  overflow: hidden;
+}
+
+.phone-screen {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position:center;
+}
+
+/* App list items */
+.apps-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 550px;
+  width: 100%;
+}
+
+.app-card {
+  padding: 12px;
+  border-bottom: 1px solid #2f2f2f;
+  cursor:pointer;
+  display: flex;
+  align-items:flex-start;
+  gap:12px;
+  border-radius:6px;
+}
+
+.app-card:hover {
+  background: #13151a;
+}
+
+.app-card.active {
+  background:#1c1f2b;
+  border:1px solid #23d5ab;
+}
+
+.app-card-icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+.app-card-title {
+  font-size:14px;
+  color:white;
+  font-weight:500;
+}
+.app-card-desc {
+  font-size:12px;
+  color:#9d9d9d;
+  margin-top:3px;
+}
+/* active color */
+.app-card.active .app-card-title {
+  color: #23d5ab;
+}
+.app-card.active .app-card-icon svg {
+  color:white;
+  background:#23d5ab;
+  padding:6px;
+  border-radius:50%;
+}

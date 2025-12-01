@@ -1,0 +1,458 @@
+/* ===== GLOBAL PAGE STYLE ===== */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #f9f9f9;
+  /* Subtle light grid background */
+  background-image: 
+    linear-gradient(to right, rgba(0, 0, 0, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.03) 1px, transparent 1px);
+  background-size: 35px 35px;
+  background-attachment: fixed;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* ===== HERO ===== */
+.hero-section {
+  width: 100%;
+  height: 40vh; /* or 50vh if you want taller */
+  background: url("./images/cont.jpg") center center no-repeat;
+  background-size: cover; /* 👈 makes it fill the whole background */
+  background-attachment: scroll;
+  background-color: #000; /* fallback background */
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 6rem;
+  border-bottom: 2px solid #eee;
+  overflow: hidden;
+  border-radius: 0; /* remove any corner rounding if added */
+}
+
+/* Optional: dark overlay for better text contrast */
+.hero-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 1;
+}
+
+.hero-section h1 {
+  color: #fff;
+  font-size: 2.5rem;
+  font-weight: 600;
+  text-align: center;
+  z-index: 2;
+  letter-spacing: 1px;
+}
+
+/* Responsive height adjustments */
+@media (max-width: 768px) {
+  .hero-section {
+    height: 30vh;
+    background-position: top;
+  }
+
+  .hero-section h1 {
+    font-size: 1.8rem;
+  }
+}
+/* ===== TOP INFO SECTION ===== */
+.top-info {
+  width: 100%;
+  background: #fff;
+  padding: 4rem 1.5rem;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  justify-content: center;
+}
+
+.top-info-content {
+  max-width: 900px;
+  text-align: center;
+}
+
+.top-info-content h2 {
+  font-size: 1.9rem;
+  font-weight: 600;
+  color: #111;
+  margin-bottom: 1rem;
+  line-height: 1.4;
+}
+
+.top-info-content h2 span {
+  color: #0077ff;
+}
+
+.top-info-content p {
+  color: #555;
+  font-size: 1rem;
+  margin-bottom: 2rem;
+}
+
+/* Contact details inside top section */
+.contact-icons {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  flex-wrap: wrap;
+  margin-top: 1.5rem;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #f9f9f9;
+  padding: 1rem 1.5rem;
+  border-radius: 12px;
+  border: 1px solid #e0e0e0;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+}
+
+.contact-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 15px rgba(0, 119, 255, 0.1);
+}
+
+.contact-item i {
+  background: #0077ff;
+  color: white;
+  border-radius: 50%;
+  padding: 10px;
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-item h3 {
+  margin: 0;
+  font-size: 1rem;
+  color: #111;
+}
+
+.contact-item p {
+  margin: 2px 0 0;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .contact-icons {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.2rem;
+  }
+
+  .top-info-content h2 {
+    font-size: 1.5rem;
+  }
+}
+
+
+/* ===== CONTACT GRID ===== */
+.contact-container {
+  padding: 3rem 1.5rem;
+  display: flex;
+  justify-content: center;
+}
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* keep two columns */
+  gap: 3rem;
+  max-width: 1100px;
+  width: 100%;
+}
+
+/* ===== LEFT INFO ===== */
+.info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1.4rem;
+}
+.info h2 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.info h2 span {
+  color: #0077ff;
+}
+.info p {
+  color: #666;
+  font-size: 1rem;
+}
+.info-box {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 0.8rem 0;
+}
+.info-box .icon {
+  background: #0077ff;
+  color: white;
+  border-radius: 50%;
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.info-box i {
+  width: 20px;
+  height: 20px;
+}
+.info-box h3 {
+  font-size: 1rem;
+  margin: 0;
+}
+.info-box p {
+  color: #444;
+  margin: 4px 0 0;
+}
+
+/* ===== CONTACT FORM SECTION ===== */
+.contact-container {
+  padding: 5rem 1.5rem;
+  display: flex;
+  justify-content: center;
+}
+
+.contact-grid {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.form-card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+  padding: 3.5rem 4rem;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  transition: all 0.3s ease;
+}
+
+.form-card:hover {
+  box-shadow: 0 10px 30px rgba(0, 119, 255, 0.12);
+}
+
+.form-card h3 {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #111;
+}
+
+.form-card p {
+  color: #666;
+  margin-bottom: 2.5rem;
+  font-size: 1rem;
+}
+
+/* ===== GRID SYSTEM ===== */
+.grid {
+  display: grid;
+  gap: 2rem;
+}
+
+.grid-2 {
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+/* ===== INPUT STYLES ===== */
+label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #333;
+  font-size: 0.95rem;
+}
+
+label span {
+  color: #e63946;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 16px 18px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 1rem;
+  background: #fafafa;
+  transition: all 0.25s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #0077ff;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(0, 119, 255, 0.15);
+  outline: none;
+}
+
+textarea {
+  resize: none;
+  height: 140px;
+}/* ===== BUTTON ===== */
+.btn-submit {
+  background: #0077ff;
+  color: #fff;
+  border: none;
+  padding: 16px 60px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 12px;
+  cursor: pointer;
+  margin-top: 2.5rem;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  letter-spacing: 0.5px;
+}
+
+.btn-submit:hover {
+  background: #005fcc;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 119, 255, 0.25);
+}
+/* ===== PHONE INPUT WITH COUNTRY CODE ===== */
+.phone-field {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.country-code {
+  width: 170px;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fafafa;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.country-code:focus {
+  border-color: #0077ff;
+  box-shadow: 0 0 0 2px rgba(0, 119, 255, 0.15);
+  background: #fff;
+  outline: none;
+}
+
+.phone-field input {
+  flex: 1;
+  padding: 12px 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  background: #fafafa;
+  transition: all 0.3s ease;
+}
+
+.phone-field input:focus {
+  border-color: #0077ff;
+  box-shadow: 0 0 0 2px rgba(0, 119, 255, 0.15);
+  background: #fff;
+  outline: none;
+}
+
+@media (max-width: 768px) {
+  .phone-field {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .country-code {
+    width: 100%;
+  }
+}
+
+/* ===== SPACING BETWEEN FORM BLOCKS ===== */
+.form-card form > div {
+  margin-bottom: 1.4rem;
+}
+
+/* ===== BOTTOM SECTION ===== */
+.bottom-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  margin-top: 4rem;
+}
+.card {
+  position: relative;
+  height: 250px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  overflow: hidden;
+}
+.card .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+}
+.card .content {
+  position: relative;
+  z-index: 2;
+  padding: 1.2rem;
+}
+.card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+}
+.card p {
+  color: #f1f1f1;
+  font-size: 0.9rem;
+}
+.card .email {
+  font-weight: 600;
+  color: #fff;
+  margin-top: 0.6rem;
+  font-size: 0.95rem;
+}
+.card.supplier {
+  background: url('https://assets.eulermotors.com/supplier_vendor_contact_us_mobile_12_w_360_x_h_480_pix_2d3e8c4853.jpg') center/cover no-repeat;
+}
+.card.jobs {
+  background: url('https://assets.eulermotors.com/job_opportunity_contact_us_mobile_13_w_360_x_h_480_pix_64119ad0ff.jpg') center/cover no-repeat;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  .contact-grid {
+    grid-template-columns: 1fr; /* stack on small screens */
+  }
+  .grid-2 {
+    grid-template-columns: 1fr; /* form fields stack on mobile */
+  }
+  .form-card {
+    padding: 2rem 1.4rem;
+  }
+  .btn-submit {
+    width: 100%;
+  }
+  .hero-section {
+    height: 30vh;
+  }
+}

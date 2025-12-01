@@ -1,0 +1,16 @@
+RewriteEngine On
+
+# Serve career.html when visiting /career or /career/
+DirectoryIndex career.html
+
+# Rewrite /career → career.html
+RewriteCond %{REQUEST_URI} ^/career/?$
+RewriteRule ^career/?$ /career/career.html [L]
+
+# Remove .html from address bar
+RewriteCond %{THE_REQUEST} \s/+career/career\.html[\s?]
+RewriteRule ^career/career\.html$ /career [R=301,L]
+
+# Prevent redirect loop
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d

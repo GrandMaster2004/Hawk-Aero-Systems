@@ -1,0 +1,10 @@
+RewriteEngine On
+
+DirectoryIndex p3.html
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^$ p3.html [L]
+
+RewriteCond %{THE_REQUEST} \s/+(.+)\.html[\s?]
+RewriteRule ^ %1 [R=301,L]

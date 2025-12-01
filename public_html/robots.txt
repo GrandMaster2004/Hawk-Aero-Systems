@@ -1,0 +1,19 @@
+User-agent: *
+Allow: /
+
+# Block sensitive folders
+Disallow: /admin/
+Disallow: /track/
+Disallow: /uploads/
+Disallow: /vendor/
+Disallow: /composer.json
+Disallow: /composer.lock
+
+# Allow important public pages
+Allow: /products/
+Allow: /career/
+Allow: /distributor/
+Allow: /contact/
+
+# Sitemap location
+Sitemap: https://www.hawkaerosystem.co.uk/sitemap.xml

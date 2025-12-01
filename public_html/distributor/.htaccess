@@ -1,0 +1,16 @@
+RewriteEngine On
+
+# Serve distributor.html when visiting /distributor or /distributor/
+DirectoryIndex distributor.html
+
+# Rewrite /distributor → distributor.html
+RewriteCond %{REQUEST_URI} ^/distributor/?$
+RewriteRule ^distributor/?$ /distributor/distributor.html [L]
+
+# Remove .html from address bar
+RewriteCond %{THE_REQUEST} \s/+distributor/distributor\.html[\s?]
+RewriteRule ^distributor/distributor\.html$ /distributor [R=301,L]
+
+# Prevent redirect loop
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d

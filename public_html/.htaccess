@@ -1,0 +1,4 @@
+RewriteEngine On
+Options -Indexes
+RewriteEngine On
+RewriteRule ^google675bf82facdde14f.html$ - [L]

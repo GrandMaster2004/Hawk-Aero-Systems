@@ -1,0 +1,14 @@
+RewriteEngine On
+
+# If the URL is a folder request (/products/p1)
+# serve p1.html automatically
+DirectoryIndex p1.html
+
+# If user opens /products/p1/ OR /products/p1
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^$ p1.html [L]
+
+# Remove .html from URL
+RewriteCond %{THE_REQUEST} \s/+(.+)\.html[\s?]
+RewriteRule ^ %1 [R=301,L]

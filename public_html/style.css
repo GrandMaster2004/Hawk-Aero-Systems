@@ -1,0 +1,228 @@
+body {
+  margin: 0;
+}
+
+.hero-section {
+  position: relative;
+  height: 90vh;
+  overflow: hidden;
+}
+
+@media screen and (max-width: 600px) {
+  .hero-section {
+    height: 100vh;
+  }
+}
+
+.hero-slider {
+  position: absolute;
+  inset: 0;
+}
+
+.slide {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+.slide.active {
+  opacity: 1;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.7), transparent, rgba(0,0,0,0.3));
+}
+
+.nav-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(4px);
+  border-radius: 50%;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.nav-btn:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+.prev { left: 20px; }
+.next { right: 20px; }
+
+
+
+
+
+
+
+
+
+/* MOBILE VIEW FIXES */
+@media (max-width:768px){
+
+  /* hero */
+  .hero-section{
+    height:60vh;
+  }
+  .nav-btn{
+    width:34px;
+    height:34px;
+  }
+
+  /* business growth */
+  .business-growth-container{
+    flex-direction:column;
+    gap:20px;
+    padding:20px;
+  }
+  .bg-right img{
+    width:100%;
+  }
+  .bg-floating-card{
+    bottom:10px;
+    right:10px;
+    transform:scale(.85);
+  }
+
+  /* product cards slider */
+  .ps-slider{
+    overflow-x:scroll;
+    scroll-snap-type:x mandatory;
+  }
+  .ps-track{
+    width:auto;
+    display:flex;
+    gap:14px;
+  }
+  .ps-card{
+    min-width:80%;
+    scroll-snap-align:center;
+  }
+  .ps-nav{
+    display:none;
+  }
+
+  /* apps section */
+  .apps-layout{
+    flex-direction:column;
+    text-align:center;
+    gap:30px;
+  }
+  .apps-phone{
+    width:90%;
+    margin:auto;
+  }
+  .apps-list{
+    width:100%;
+  }
+
+  /* tech features */
+  .tech-content{
+    flex-direction:column;
+    gap:30px;
+  }
+  .tech-tabs{
+    flex-wrap:wrap;
+    justify-content:center;
+  }
+  .tech-image-wrap img{
+    width:100%;
+  }
+  .tech-desc{
+    font-size:14px;
+  }
+
+}
+
+/* EXTRA GLOBAL RESPONSIVE FIXES */
+@media(max-width:768px){
+
+  h1, h2, h3{
+    font-size:clamp(18px,5vw,26px);
+  }
+  p{
+    font-size:14px;
+    line-height:22px;
+  }
+
+  section{
+    padding:40px 18px;
+  }
+
+  /* hide overflow hero */
+  .hero-section{
+    height:85vh;
+  }
+
+  /* BG Section minor alignment */
+  .bg-heading span{
+    display:block;
+  }
+
+  /* product header center */
+  .ps-header{
+    text-align:center;
+    padding:0 20px;
+  }
+
+  /* TCO + placeholder blocks full width */
+  #tco-placeholder, #header-placeholder{
+    width:100%;
+  }
+
+  /* tech title center */
+  .tech-title{
+    text-align:center;
+  }
+
+  /* reduce padding bottom */
+  .tech-section{
+    padding-bottom:50px;
+  }
+}
+
+
+/* SMALL MOBILE (Real phones <480) */
+@media(max-width:480px){
+
+  .hero-section{
+    height:90vh;
+  }
+
+  .ps-card{
+    min-width:88%;
+  }
+
+  .tech-tabs button{
+    flex:1 0 45%;
+  }
+
+  .apps-phone{
+    width:100%;
+  }
+
+}
+
+*{
+  max-width:100%;
+  box-sizing:border-box;
+}
+body, html{
+  overflow-x:hidden;
+}
+html, body {
+  overflow-x: hidden;
+}
+
+
+
+

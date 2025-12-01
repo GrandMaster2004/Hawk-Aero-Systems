@@ -1,0 +1,1041 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>About Us – Hawk Aerosystem | UK Aerospace & UAV Innovators</title>
+
+  <meta
+    name="description"
+    content="Hawk Aerosystem is a UK-based leader in UAV manufacturing, drone services, aviation training, and aerospace innovation. Learn about our story, team, vision and corporate governance."
+  />
+
+  <link rel="icon" type="image/x-icon" href="/favicon/5.png" />
+
+  <!-- Global Styles -->
+  <link rel="stylesheet" href="../header.css" />
+  <link rel="stylesheet" href="../footer/footer.css" />
+  <link rel="stylesheet" href="../career/career.css" />
+
+  <style>
+    /* ========= PAGE BASE – GLASS WHITE THEME ========= */
+    :root {
+      --bg-page: #f5f5f7;
+      --bg-card: rgba(255, 255, 255, 0.82);
+      --bg-card-solid: #ffffff;
+      --text-main: #111111;
+      --text-soft: #4b5563;
+      --border-soft: rgba(15, 23, 42, 0.08);
+      --shadow-soft: 0 12px 35px rgba(15, 23, 42, 0.08);
+      --shadow-strong: 0 24px 70px rgba(15, 23, 42, 0.12);
+      --radius-xl: 32px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      margin: 0;
+      background:
+        radial-gradient(circle at top, rgba(0, 0, 0, 0.04), transparent 55%),
+        radial-gradient(circle at bottom, rgba(0, 0, 0, 0.03), transparent 55%),
+        var(--bg-page);
+      color: var(--text-main);
+      overflow-x: hidden;
+    }
+
+    main.about-root {
+      max-width: 1500px;
+      margin: 110px auto 90px;
+      padding: 0 24px 40px;
+      position: relative;
+    }
+
+    /* ========= HERO ========= */
+
+    .hero-modern {
+      position: relative;
+      border-radius: 40px;
+      overflow: hidden;
+      min-height: 420px;
+      display: flex;
+      align-items: center;
+      padding: 50px 60px;
+      background: rgba(255, 255, 255, 0.9);
+      box-shadow: var(--shadow-strong);
+      isolation: isolate;
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+      overflow: hidden;
+    }
+
+    .hero-bg img {
+      width: 100%;
+      
+      object-fit: cover;
+      filter: grayscale(100%) contrast(1.05) brightness(1.02);
+      opacity: 0.3;
+      transform: scale(1.08);
+      transition: transform 0.8s ease-out;
+    }
+
+    .hero-modern:hover .hero-bg img {
+      transform: scale(1.12);
+    }
+
+    .hero-gradient {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(120deg, rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.75));
+      z-index: -1;
+    }
+
+    .hero-content {
+      max-width: 620px;
+      color: var(--text-main);
+    }
+
+    .hero-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(15, 23, 42, 0.12);
+      background: rgba(255, 255, 255, 0.85);
+      font-size: 0.78rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #111111;
+      margin-bottom: 18px;
+    }
+
+    .hero-kicker-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: #16a34a;
+      box-shadow: 0 0 12px rgba(22, 163, 74, 0.8);
+    }
+
+    .hero-title {
+      font-size: clamp(2.8rem, 3.4vw + 1.6rem, 3.8rem);
+      font-weight: 750;
+      letter-spacing: -0.05em;
+      margin: 0 0 12px;
+      color: var(--text-main);
+    }
+
+    .hero-sub {
+      font-size: 1rem;
+      line-height: 1.8;
+      color: var(--text-soft);
+      max-width: 520px;
+      margin-bottom: 26px;
+    }
+
+    .hero-inline {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px 32px;
+      align-items: center;
+    }
+section {
+    padding: 80px 1%;
+}
+    .hero-pill {
+      padding: 10px 22px;
+      border-radius: 999px;
+      border: 1px solid rgba(15, 23, 42, 0.16);
+      background: rgba(255, 255, 255, 0.9);
+      box-shadow: var(--shadow-soft);
+      font-size: 0.88rem;
+      color: var(--text-main);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .hero-pill strong {
+      color: #000000;
+      font-weight: 700;
+    }
+
+    .hero-mini-stat {
+      font-size: 0.86rem;
+      color: var(--text-soft);
+    }
+
+    .hero-mini-stat span {
+      display: block;
+    }
+
+    .hero-mini-stat .label {
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      font-size: 0.7rem;
+      color: #6b7280;
+    }
+
+    /* ========= OVERLAPPING STATS BAR ========= */
+
+    .stats-bar {
+      position: relative;
+      margin-top: 16px;
+      margin-bottom: 20px;
+      padding: 14px 18px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.9);
+      border: 1px solid rgba(15, 23, 42, 0.1);
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px 28px;
+      justify-content: center;
+      align-items: center;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+
+    .stats-item {
+      display: flex;
+      flex-direction: column;
+      min-width: 130px;
+      text-align: center;
+    }
+
+    .stats-number {
+      font-size: 1.15rem;
+      font-weight: 650;
+      color: #111827;
+    }
+
+    .stats-label {
+      font-size: 0.75rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #6b7280;
+      margin-top: 2px;
+    }
+
+    /* ========= STORY SECTION ========= */
+
+    .section-block {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+      gap: 40px;
+      align-items: start;
+      margin-top: 40px;
+    }
+
+    .section-left {
+      background: var(--bg-card);
+      border-radius: var(--radius-xl);
+      padding: 30px 32px;
+      border: 1px solid var(--border-soft);
+      box-shadow: var(--shadow-soft);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+    }
+
+    .section-eyebrow {
+      font-size: 0.78rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #6b7280;
+      margin-bottom: 6px;
+    }
+
+    .section-title {
+      font-size: 1.8rem;
+      font-weight: 650;
+      margin-bottom: 14px;
+      color: #111111;
+    }
+
+    .section-body {
+      font-size: 0.98rem;
+      line-height: 1.8;
+      color: var(--text-soft);
+    }
+
+    .section-body p + p {
+      margin-top: 12px;
+    }
+
+    .section-right {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .panel-card {
+      background: var(--bg-card);
+      border-radius: 26px;
+      padding: 20px 22px;
+      border: 1px solid var(--border-soft);
+      box-shadow: var(--shadow-soft);
+      transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+      position: relative;
+      overflow: hidden;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+
+    .panel-card::before {
+      content: "";
+      position: absolute;
+      inset: -40%;
+      background: radial-gradient(circle at top left, rgba(0, 0, 0, 0.06), transparent 60%);
+      opacity: 0;
+      transition: opacity 0.35s ease;
+      pointer-events: none;
+    }
+
+    .panel-card:hover {
+      transform: translateY(-6px) translateZ(0);
+      box-shadow: var(--shadow-strong);
+      border-color: rgba(15, 23, 42, 0.18);
+    }
+
+    .panel-card:hover::before {
+      opacity: 1;
+    }
+
+    .panel-label {
+      font-size: 0.75rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: #9ca3af;
+      margin-bottom: 6px;
+    }
+
+    .panel-title {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: #111111;
+    }
+
+    .panel-text {
+      font-size: 0.95rem;
+      color: var(--text-soft);
+      line-height: 1.7;
+    }
+
+    /* ========= GRID CARDS (VISION / TEAM / GOVERNANCE) ========= */
+
+    .info-grid {
+      margin-top: 44px;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .info-card {
+      background: var(--bg-card);
+      border-radius: 26px;
+      padding: 22px 24px 20px;
+      border: 1px solid var(--border-soft);
+      box-shadow: var(--shadow-soft);
+      transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+      position: relative;
+      overflow: hidden;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+
+    .info-card::after {
+      content: "";
+      position: absolute;
+      inset: -40%;
+      background: radial-gradient(circle at bottom right, rgba(0, 0, 0, 0.05), transparent 60%);
+      opacity: 0;
+      transition: opacity 0.35s ease;
+      pointer-events: none;
+    }
+
+    .info-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-strong);
+      border-color: rgba(15, 23, 42, 0.18);
+    }
+
+    .info-card:hover::after {
+      opacity: 1;
+    }
+
+    .info-label {
+      font-size: 0.75rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #9ca3af;
+      margin-bottom: 4px;
+    }
+
+    .info-title {
+      font-size: 1.15rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: #111111;
+    }
+
+    .info-text {
+      font-size: 0.95rem;
+      color: var(--text-soft);
+      line-height: 1.7;
+    }
+
+    /* ========= CTA ========= */
+
+    .about-cta {
+      margin-top: 52px;
+      text-align: center;
+      padding: 28px 24px 8px;
+    }
+
+    .about-cta h2 {
+      font-size: 2.1rem;
+      font-weight: 700;
+      letter-spacing: -0.04em;
+      margin: 0 0 10px;
+      color: #111111;
+    }
+
+    .about-cta p {
+      max-width: 640px;
+      margin: 0 auto 22px;
+      color: var(--text-soft);
+      font-size: 0.98rem;
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 30px;
+      border-radius: 999px;
+      border: 1.6px solid #111111;
+      font-weight: 600;
+      font-size: 0.94rem;
+      text-decoration: none;
+      color: #111111;
+      background: #ffffff;
+      transition: background 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease, color 0.25s ease;
+    }
+
+    .btn-outline span {
+      font-size: 1.1rem;
+    }
+
+    .btn-outline:hover {
+      background: #111111;
+      color: #ffffff;
+      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.25);
+      transform: translateY(-2px);
+    }
+
+    /* ========= ANIMATIONS (SCROLL REVEAL) ========= */
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(26px);
+      transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-delay-1 {
+      transition-delay: 0.18s;
+    }
+
+    .reveal-delay-2 {
+      transition-delay: 0.3s;
+    }
+
+    .reveal-delay-3 {
+      transition-delay: 0.42s;
+    }
+
+    /* ========= RESPONSIVE ========= */
+
+    @media (max-width: 1024px) {
+      .hero-modern {
+        padding: 32px 26px;
+        border-radius: 30px;
+      }
+
+      .section-block {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .info-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      main.about-root {
+        margin-top: 90px;
+        padding-inline: 16px;
+      }
+
+      .hero-modern {
+        min-height: 380px;section 
+      }
+
+      .stats-bar {
+        border-radius: 26px;
+      }
+    }
+    /* Floating small glass image inside hero */
+/* ================================
+   PERFECT RESPONSIVE IMAGE FIX
+================================ */
+
+/* Desktop — image beside text */
+.hero-modern {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 520px;
+  padding-right: 400px; /* space for image */
+}
+.hero-float-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* Reduce hero content width so image comes closer */
+.hero-content {
+  max-width: 48%;       /* was 620px – now responsive */
+  padding-right: 20px;  /* reduces spacing */
+}
+
+/* Make image side container tighter */
+.hero-float-img {
+  right: 20px;     /* was 40px */
+  bottom: 30px;    /* move up slightly */
+}
+
+/* Hero container adjustments */
+.hero-modern {
+  padding: 50px 40px;   /* reduce horizontal padding */
+  gap: 0;               /* ensure no unwanted flex gap */
+}
+
+/* Image beside text becomes aligned closer */
+.hero-modern {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Make text + image sit closer on large screens */
+@media (min-width: 1200px) {
+  .hero-modern {
+    padding: 50px 32px;
+  }
+
+  .hero-content {
+    max-width: 50%;
+  }
+
+  .hero-float-img {
+    width: 260px;
+    height: 260px;
+    right: 10px;
+  }
+}
+
+/* Proper responsive behavior — image moves below text */
+@media (max-width: 1024px) {
+  .hero-modern {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+  }
+
+  .hero-content {
+    max-width: 100%;
+    padding-right: 0;
+  }
+
+  .hero-float-img {
+    position: relative;
+    margin-top: 28px;
+    right: 0;
+    bottom: 0;
+    width: 260px;
+    height: 260px;
+  }
+}
+
+.hero-float-img {
+  position: absolute;
+  right: 60px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 320px;
+  height: 320px;
+  border-radius: 32px;
+  overflow: hidden;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(0,0,0,0.12);
+  box-shadow: 0 22px 55px rgba(0,0,0,0.18);
+  z-index: 5;
+}
+
+/* Tablet — image still beside text but smaller */
+@media (max-width: 1024px) {
+  .hero-modern {
+    padding-right: 300px;
+  }
+
+  .hero-float-img {
+    right: 30px;
+    width: 250px;
+    height: 250px;
+  }
+}
+
+/* Small tablets — still beside but smaller */
+@media (max-width: 850px) {
+  .hero-modern {
+    padding-right: 240px;
+  }
+
+  .hero-float-img {
+    width: 200px;
+    height: 200px;
+    right: 20px;
+  }
+}
+
+/* Mobile — image moves BELOW the text */
+@media (max-width: 700px) {
+  .hero-modern {
+    display: block;
+    padding: 40px 20px 60px !important;
+    min-height: auto;
+  }
+
+  .hero-float-img {
+    position: relative;
+    top: auto;
+    right: auto;
+    transform: none;
+    
+    width: 260px;
+    height: 260px;
+
+    margin: 30px auto 0;
+    display: block;
+  }
+}
+
+/* Very small phones */
+@media (max-width: 420px) {
+  .hero-float-img {
+    width: 220px;
+    height: 220px;
+  }
+}
+
+
+/* Bottom soft fade overlay */
+.hero-overlay-bottom {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 140px;
+  background: linear-gradient(to bottom, rgba(255,255,255,0), rgba(245,245,247,1));
+  z-index: 1;
+}
+
+/* Wide bottom hero image */
+.hero-wide-img {
+  position: absolute;
+  bottom: -90px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 92%;
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: 0 18px 60px rgba(0,0,0,0.15);
+  z-index: 5;
+  background: #fff;
+}
+
+.hero-wide-img img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 28px;
+}
+
+/* Add spacing for the next section since hero now extends visually */
+.about-root {
+  padding-top: 150px;
+}
+
+
+
+/* ===========================
+   TEAM & GOVERNANCE SECTIONS
+=========================== */
+
+.team-section,
+.gov-section {
+  margin-top: 60px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: 40px;
+  align-items: center;
+}
+
+/* TEAM SECTION */
+.team-image img,
+.gov-image img {
+  width: 100%;
+  border-radius: var(--radius-xl);
+  object-fit: cover;
+  box-shadow: var(--shadow-soft);
+  background: #fff;
+}
+
+.team-content,
+.gov-content {
+  background: var(--bg-card);
+  border-radius: var(--radius-xl);
+  padding: 30px 32px;
+  border: 1px solid var(--border-soft);
+  box-shadow: var(--shadow-soft);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+/* Flip order for visual rhythm on desktop:
+   Team → image left / text right
+   Governance → text left / image right  */
+.team-section {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+}
+
+.team-image {
+  order: 1;
+}
+.team-content {
+  order: 2;
+}
+
+.gov-content {
+  order: 1;
+}
+.gov-image {
+  order: 2;
+}
+
+/* Typography inside cards reuses existing section classes */
+.team-content .section-title,
+.gov-content .section-title {
+  margin-bottom: 12px;
+}
+
+/* ===========================
+   RESPONSIVE BEHAVIOUR
+=========================== */
+
+@media (max-width: 1024px) {
+  .team-section,
+  .gov-section {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  .team-image,
+  .gov-image,
+  .team-content,
+  .gov-content {
+    order: unset;
+  }
+}
+
+@media (max-width: 768px) {
+  .team-content,
+  .gov-content {
+    padding: 22px 20px;
+  }
+
+  .team-section,
+  .gov-section {
+    margin-top: 48px;
+  }
+}
+/* ===== Two-Column Layout Fix ===== */
+
+
+  </style>
+</head>
+
+<body>
+  <div id="header-placeholder"></div>
+
+  <main class="about-root">
+    <!-- HERO -->
+<section class="hero-modern reveal">
+  <div class="hero-bg">
+    <img
+      src="/aboutus/images/motor.png"
+      alt=""
+    />
+  </div>
+
+  <!-- Soft bottom fade for premium look -->
+  <div class="hero-overlay-bottom"></div>
+
+  <!-- Floating glass image badge (optional small hero image) -->
+  <div class="hero-float-img">
+    <img src="/aboutus/images/asd.jpeg" alt="Drone Image" />
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-kicker">
+      <span class="hero-kicker-dot"></span>
+      HAWK AEROSYSTEM • UNITED KINGDOM
+    </div>
+
+    <h1 class="hero-title">Engineering the Future of Aviation & UAV Systems.</h1>
+    <p class="hero-sub">
+      Hawk Aerosystem is a UK-based aerospace and UAV innovator, helping businesses and
+      governments become high-performance organisations through advanced aviation technology,
+      training and mission-ready drone solutions.
+    </p>
+
+    <div class="hero-inline">
+      <div class="hero-pill">
+        <strong>7+ Years</strong>
+        in UK aerospace & UAV operations
+      </div>
+
+      <div class="hero-mini-stat">
+        <span class="label">Focus</span>
+        <span>Aviation education, infrastructure & innovation.</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Wide bottom hero showcase image -->
+  <div class="hero-wide-img">
+    <img src="asd.jpeg" alt="Aerospace Wide Showcase" />
+  </div>
+</section>
+
+
+    <!-- OVERLAPPING STATS BAR -->
+    <div class="stats-bar reveal reveal-delay-1">
+      <div class="stats-item">
+        <span class="stats-number">7+ Years</span>
+        <span class="stats-label">Operating in the UK</span>
+      </div>
+      <div class="stats-item">
+        <span class="stats-number">Global Clients</span>
+        <span class="stats-label">Businesses & Governments</span>
+      </div>
+      <div class="stats-item">
+        <span class="stats-number">Aviation & UAV</span>
+        <span class="stats-label">Education at the Core</span>
+      </div>
+    </div>
+
+    <!-- OUR STORY + SIDE PANELS -->
+    <section class="section-block">
+      <div class="section-left reveal">
+        <div class="section-eyebrow">OUR STORY</div>
+        <h2 class="section-title">Built in the UK. Connected to the World.</h2>
+        <div class="section-body">
+          <p>
+            Hawk Aerosystem’s operations in the <strong>United Kingdom</strong> are essential to our
+            global success. Over the past several years, our presence in the UK has grown
+            dramatically, supported by a workforce known for its commitment to serving clients
+            around the world in a first-class way.
+          </p>
+          <p>
+            The UK has become truly critical to our mission: helping our clients become
+            high-performance businesses and governments through aerospace innovation, unmanned
+            systems and intelligent aviation solutions.
+          </p>
+          <p>
+            Hawk Aerosystem has been operating in the UK for more than seven years and is now an
+            integral part of the country’s economic and technological fabric. We actively
+            participate in high-level global forums that highlight the UK’s influence on the world
+            stage — economically, culturally and politically.
+          </p>
+          <p>
+            These platforms give us the opportunity to be part of the dialogue on the UK’s future,
+            sharing Hawk Aerosystem’s vision for growth and prosperity and contributing to the
+            nation’s ambition to become a leading global aviation and UAV hub.
+          </p>
+          <p>
+            As the United Kingdom continues to unlock its economic potential, we believe it must
+            sharpen its focus on infrastructure — physical, digital and social — and, in particular,
+            on education. To drive the next generation of growth and competitiveness, business
+            leaders and policymakers must work together to develop future talent by addressing the
+            accessibility, affordability and accountability of education today.
+          </p>
+        </div>
+      </div>
+
+      <div class="section-right">
+        <article class="panel-card reveal reveal-delay-1">
+          <div class="panel-label">EDUCATION & TALENT</div>
+          <div class="panel-title">Aviation Education as a Growth Engine</div>
+          <div class="panel-text">
+            We believe education is the key to developing a competitive workforce, competitive
+            companies and a competitive nation. Hawk Aerosystem supports programmes that build
+            aviation and UAV skills, ensuring the UK remains at the forefront of global aerospace
+            innovation.
+          </div>
+        </article>
+
+        <article class="panel-card reveal reveal-delay-2">
+          <div class="panel-label">GLOBAL PERSPECTIVE</div>
+          <div class="panel-title">Contributing to Global Aviation Dialogues</div>
+          <div class="panel-text">
+            From world economic forums to sector-specific convergence events, we engage with
+            industry leaders, policymakers and innovators to explore what makes the UK unique, what
+            will fuel its growth, and how the future of aviation and UAVs will be shaped.
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- GRID CARDS: VISION / TEAM / GOVERNANCE -->
+    
+
+    <!-- TEAM SECTION – IMAGE + FULL TEXT -->
+    <section class="team-section">
+      <div class="team-image reveal">
+        <img src="/aboutus/images/tea.png" alt="Hawk Aerosystem professional office team" />
+      </div>
+
+      <div class="team-content reveal reveal-delay-1">
+        <div class="section-eyebrow">OUR TEAM</div>
+        <h2 class="section-title">Our Team of Professionals</h2>
+        <div class="section-body">
+          <p>
+            Our team is our most imperative asset. At Hawk Aerosystem, professionals across the
+            organisation work with great zeal to realise the shared goals of our company and our
+            clients. Our workforce includes experienced trainers, managers, consultants, business
+            development staff, quality auditors and highly skilled technical specialists.
+          </p>
+          <p>
+            Each team member is selected on the basis of their proven expertise and domain
+            knowledge. To keep pace with rapid change in aviation and UAV technology, we conduct
+            regular training and upskilling programmes. This continuous learning culture helps us
+            stay aligned with new regulations, market trends and emerging technologies, and it
+            enables our people to understand and address client needs with exceptional precision.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CORPORATE GOVERNANCE – IMAGE + FULL TEXT -->
+    <section class="gov-section">
+      <div class="gov-content reveal">
+        <div class="section-eyebrow">CORPORATE GOVERNANCE</div>
+        <h2 class="section-title">Governance Grounded in Responsibility & Trust</h2>
+        <div class="section-body">
+          <p>
+            Earning the trust of Hawk Aerosystem’s investors, customers, employees, suppliers and
+            the communities we serve requires a relentless focus on sound corporate governance
+            principles. It demands a commitment from every individual — from the Boardroom to the
+            hangar floor — to do what is right, every time.
+          </p>
+          <p>
+            Our Board of Directors has adopted a set of corporate governance principles that, together
+            with our constitutional documents and committee charters, provide a clear and effective
+            framework for oversight. These principles are reviewed regularly by the Governance,
+            Organisation and Nominating Committee to ensure they evolve in line with regulatory
+            guidance and best practice.
+          </p>
+          <p>
+            Hawk Aerosystem’s business is conducted by its employees, managers and officers, led by
+            the Chief Executive Officer and overseen by the Board. Directors are responsible for
+            exercising their business judgement in what they reasonably believe to be the best
+            interests of the company and its shareholders.
+          </p>
+          <p>
+            The Board selects the CEO, appoints senior officers and ensures that long-term
+            shareholder interests are served responsibly. We recognise that sustainable value is
+            created when we also consider the perspectives of employees, customers, partners,
+            suppliers and the wider communities in which we operate.
+          </p>
+        </div>
+      </div>
+
+      <div class="gov-image reveal reveal-delay-1">
+        <img src="/aboutus/images/cp.png" alt="Corporate governance boardroom at Hawk Aerosystem" />
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="about-cta reveal reveal-delay-1">
+      <h2>Join Us in Building the Next Era of Aviation.</h2>
+      <p>
+        Hawk Aerosystem continues to shape the future of aviation, drones and UAV technology from
+        the United Kingdom — combining innovation, education and responsible governance.
+      </p>
+      <a href="/career" class="btn-outline">
+        Explore Careers at Hawk Aerosystem
+        <span>↗</span>
+      </a>
+    </section>
+
+  </main>
+
+  <!-- SIMPLE INTERSECTION OBSERVER FOR REVEAL + HERO PARALLAX -->
+  <script>
+    // Reveal on scroll
+    const revealEls = document.querySelectorAll(".reveal");
+    const observer = new IntersectionObserver(
+      entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.15 }
+    );
+    revealEls.forEach(el => observer.observe(el));
+
+    // Parallax hero image
+    const heroImg = document.querySelector(".hero-bg img");
+    window.addEventListener("scroll", () => {
+      const offset = window.scrollY * 0.15;
+      if (heroImg) {
+        heroImg.style.transform = `translateY(${offset}px) scale(1.08)`;
+      }
+    });
+  </script>
+
+  <script src="/script.js"></script>
+</body>
+</html>
